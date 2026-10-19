@@ -1,0 +1,53 @@
+# Installation
+
+Requires **macOS 14 Sonoma or newer** and `git`. If `git --version` asks you to install the
+command line tools, accept (or run `xcode-select --install`).
+
+## Homebrew (recommended)
+
+```bash
+brew install --cask roypadina/tap/obsidian-vault-git-watcher
+```
+
+## Manual
+
+Download `ObsidianVaultGitWatcher.zip` from the
+[latest release](https://github.com/roypadina/ObsidianVaultGitWatcher/releases/latest), unzip
+it and move `ObsidianVaultGitWatcher.app` to `/Applications`.
+
+## First launch and Gatekeeper
+
+The app is **ad-hoc signed, not notarized** (no paid Apple Developer ID). On the first launch
+macOS may say "Apple could not verify…". Either:
+
+- right-click the app in `/Applications` → **Open**, then **Open Anyway** in System Settings
+  → Privacy & Security, or
+- clear the quarantine flag once:
+
+  ```bash
+  xattr -dr com.apple.quarantine /Applications/ObsidianVaultGitWatcher.app
+  ```
+
+On first launch the app:
+
+1. opens **Settings → Vaults** (there are no vaults yet): click **+** and choose a vault;
+2. turns on **launch at login** (a LaunchAgent; macOS shows a "Background item added"
+   notice). Turn it off in Settings → General if you prefer.
+
+## Updating
+
+```bash
+brew upgrade --cask obsidian-vault-git-watcher
+```
+
+Then quit the app from its menu and open it again: the running copy keeps the old version
+until it restarts. Your vaults and settings are kept.
+
+## Uninstall
+
+```bash
+brew uninstall --zap --cask obsidian-vault-git-watcher
+```
+
+`--zap` also removes the config, state files, log and LaunchAgent. Manual uninstall: see the
+[README](https://github.com/roypadina/ObsidianVaultGitWatcher#uninstall).
