@@ -1,6 +1,6 @@
 # Building from source
 
-Requires macOS 14+ and the Xcode command line tools (`xcode-select --install`). No Xcode
+Requires macOS 14+ (builds a universal Apple Silicon + Intel binary) and the Xcode command line tools (`xcode-select --install`). No Xcode
 project and no third-party dependencies.
 
 ```bash

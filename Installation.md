@@ -1,6 +1,10 @@
 # Installation
 
-Requires **macOS 14 Sonoma or newer** and `git`. If `git --version` asks you to install the
+## Requirements
+
+macOS 14 Sonoma or later · Apple Silicon and Intel (universal binary)
+
+Also needs `git`. If `git --version` asks you to install the
 command line tools, accept (or run `xcode-select --install`).
 
 ## Homebrew (recommended)
@@ -20,8 +24,8 @@ it and move `ObsidianVaultGitWatcher.app` to `/Applications`.
 The app is **ad-hoc signed, not notarized** (no paid Apple Developer ID). On the first launch
 macOS may say "Apple could not verify…". Either:
 
-- right-click the app in `/Applications` → **Open**, then **Open Anyway** in System Settings
-  → Privacy & Security, or
+- open System Settings → Privacy & Security, scroll down and click **Open Anyway** (right-click → Open
+  no longer works on macOS 15+), or
 - clear the quarantine flag once:
 
   ```bash
