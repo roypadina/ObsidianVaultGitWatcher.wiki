@@ -33,7 +33,7 @@ Use **Change…** in the vault's settings if it moved.
 
 ## macOS says the app can't be opened
 
-It's ad-hoc signed, not notarized. See [Installation](Installation#first-launch-and-gatekeeper).
+Releases are self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway). See [Installation](Installation#first-launch-and-gatekeeper).
 
 ## It doesn't start at login
 

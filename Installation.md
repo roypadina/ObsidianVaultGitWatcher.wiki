@@ -21,7 +21,7 @@ it and move `ObsidianVaultGitWatcher.app` to `/Applications`.
 
 ## First launch and Gatekeeper
 
-The app is **ad-hoc signed, not notarized** (no paid Apple Developer ID). On the first launch
+The app is **self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway)** (no paid Apple Developer ID). On the first launch
 macOS may say "Apple could not verify…". Either:
 
 - open System Settings → Privacy & Security, scroll down and click **Open Anyway** (right-click → Open
