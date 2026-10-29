@@ -21,7 +21,12 @@ uncommitted"):
 - **Push N commits** appears when commits haven't reached the remote.
 - **Open vault folder**, **Open in Obsidian**, **Vault Settings…**.
 
-Below the vaults: **Settings…** (⌘,), **About**, **Support on Ko-fi ☕** and **Quit**.
+Below the vaults: **Settings…** (⌘,), **About**, **Support on Ko-fi ☕** and **Quit Obsidian
+Vault Git Watcher**.
+
+While Settings, About or Welcome is open, the app also shows in the Dock and gets a normal
+menu bar (About, Settings…, Hide, Quit, Window and Help, which opens this wiki), so the
+window can't get lost behind other apps. It goes back to menu bar only when you close it.
 
 ## The reminder
 
@@ -29,10 +34,12 @@ Below the vaults: **Settings…** (⌘,), **About**, **Support on Ko-fi ☕** an
 
 A vault gets a reminder once it has uncommitted changes **and** has been quiet (no file
 changes) for its quiet period, on one of its reminder days. The dialog lists the changed
-files and offers:
+files ("Modified: …", "New: …", "Deleted: …"; Hebrew and other non-ASCII names show as
+written) under the title "<vault> has uncommitted changes", and offers:
 
 - **Commit**: commits with the message you typed (or the template) and pushes.
-- **Snooze**: for the duration picked in the same window.
+- **Snooze**: for the duration picked in the same window. A custom number of hours must be
+  a positive number; the prompt asks again until it is.
 - **Skip these changes**: silent until the vault changes again.
 - Closing it, or leaving it for an hour, counts as dismissed: the next reminder comes at
   the daily reminder time.
@@ -41,6 +48,9 @@ Two vaults never show stacked dialogs: the next one appears after you answer the
 
 With **Remind with: a notification banner** you get a banner instead of a dialog (it can't
 take an answer; use the menu), counted as dismissed.
+
+A failed commit or push shows an alert that says what failed ("Couldn't commit …",
+"Couldn't push …") and what to do next.
 
 ## How changes are detected
 

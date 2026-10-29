@@ -55,4 +55,5 @@ changed files), `{vault}` (the vault's name). The field shows a live preview.
   `~/Library/Logs/obsidian-vault-git-watcher.log`): Change…, Show in Finder, Open.
 - **Configuration** — Show in Finder, **Export…** (a copy of your config.json) and
   **Import…** (validated, confirmed, and the replaced config is kept as `config.json.bak`).
-- **About** — version, About window and Ko-fi.
+- **About** — version, the About window, **Welcome Guide…** (reopens the welcome window) and
+  Ko-fi. Settings is tall enough to show this section without scrolling.

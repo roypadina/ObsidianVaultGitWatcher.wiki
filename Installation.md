@@ -34,9 +34,12 @@ macOS may say "Apple could not verify…". Either:
 
 On first launch the app:
 
-1. opens **Settings → Vaults** (there are no vaults yet): click **+** and choose a vault;
+1. shows a **Welcome** window: what the app does, where its menu bar icon is, and the
+   launch-at-login switch. **Open Settings** takes you to **Vaults** (there are none yet):
+   click **+** and choose a vault. The window comes back after an update that changes it,
+   and any time from Settings → General → **Welcome Guide…**;
 2. turns on **launch at login** (a LaunchAgent; macOS shows a "Background item added"
-   notice). Turn it off in Settings → General if you prefer.
+   notice). Turn it off in the Welcome window or in Settings → General if you prefer.
 
 ## Updating
 
