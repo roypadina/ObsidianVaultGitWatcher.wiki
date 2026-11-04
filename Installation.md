@@ -43,6 +43,8 @@ On first launch the app:
 
 ## Updating
 
+Version 0.4.0 and later ask once whether to check for updates automatically; with your yes they check once a day and ask before installing a new version. Check by hand with **Check for Updates…** in the About window or Settings → About. An update installed this way needs no `xattr` step.
+
 ```bash
 brew upgrade --cask obsidian-vault-git-watcher
 ```
