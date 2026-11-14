@@ -28,4 +28,6 @@ a remote). Details: [Installation](Installation) · [Usage](Usage) · [Settings]
 Obsidian Vault Git Watcher is free and open source. If it keeps your notes safely pushed,
 a coffee on Ko-fi keeps the next tool coming — optional and always appreciated.
 
+Once in a while, Obsidian Vault Git Watcher asks too. A small receipt card shows up a few seconds after a vault it reminded you about is back in sync. It only appears after more than 15 reminders have been resolved, and at most 3 times a year. "Ask me in 2 weeks" snoozes it, and "Nope, don't ask again" keeps it away until the next major version. If a reminder or window of the app opens while the card is still open, or you leave it unanswered for 5 minutes, it closes and counts as a snooze. It never takes keyboard focus.
+
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/roypadina)
