@@ -55,5 +55,8 @@ changed files), `{vault}` (the vault's name). The field shows a live preview.
   `~/Library/Logs/obsidian-vault-git-watcher.log`): Change…, Show in Finder, Open.
 - **Configuration** — Show in Finder, **Export…** (a copy of your config.json) and
   **Import…** (validated, confirmed, and the replaced config is kept as `config.json.bak`).
+- **Usage Data** — one anonymous report a day: app and macOS version, which features are on and counts such as
+  reminders shown, with a random ID that isn't tied to you or your Mac. Never vault names, paths or remote URLs.
+  Turning it off deletes the ID. Shown only in the release build. The full list is in the README's Privacy section.
 - **About** — version, the About window, **Welcome Guide…** (reopens the welcome window) and
   Ko-fi. Settings is tall enough to show this section without scrolling.

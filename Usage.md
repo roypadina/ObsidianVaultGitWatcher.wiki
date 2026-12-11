@@ -21,8 +21,9 @@ uncommitted"):
 - **Push N commits** appears when commits haven't reached the remote.
 - **Open vault folder**, **Open in Obsidian**, **Vault Settings…**.
 
-Below the vaults: **Settings…** (⌘,), **About**, **Support on Ko-fi ☕** and **Quit Obsidian
-Vault Git Watcher**.
+Below the vaults: **Settings…** (⌘,), **Report a Bug…**, **Request a Feature…**, **About**, **Support on Ko-fi ☕**
+and **Quit Obsidian Vault Git Watcher**. Hold ⌥ on **Report a Bug…** for **Show Feedback Prompt Now**, a preview of the
+feedback card.
 
 While Settings, About or Welcome is open, the app also shows in the Dock and gets a normal
 menu bar (About, Settings…, Hide, Quit, Window and Help, which opens this wiki), so the
