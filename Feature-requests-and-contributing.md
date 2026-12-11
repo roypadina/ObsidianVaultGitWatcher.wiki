@@ -4,7 +4,7 @@ Obsidian Vault Git Watcher is built by one person, in the evenings, and shaped b
 
 ## From the app (quickest)
 
-Pick **Report a Bug…** or **Request a Feature…** in the app's menu bar menu. Write it in the app and it becomes a public GitHub issue, no GitHub account needed. You choose whether to include the app and Mac details (versions, how many vaults are watched, launch at login, where git is installed) and the recent log, cut down to fixed phrases: never a vault name, path or remote URL. Now and then, after a vault is back in sync, a small card asks the same; **Don't Ask Again** stops it for good. Builds you compile yourself open GitHub in the browser instead.
+Pick **Report a Bug…** or **Request a Feature…** in the app's menu bar menu. Write it in the app and it becomes a public GitHub issue, no GitHub account needed. You choose whether to include the app and Mac details (versions, how many vaults are set up and watched, launch at login, where git is installed) and the recent log, cut down to fixed phrases: never a vault name, path or remote URL. Now and then, after a vault is back in sync, a small card asks the same; **Don't Ask Again** stops it for good. Builds you compile yourself open GitHub in the browser instead.
 
 ## Request a feature on GitHub
 
